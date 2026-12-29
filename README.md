@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/timzifer/fynefigure/actions/workflows/ci.yml/badge.svg)](https://github.com/timzifer/fynefigure/actions/workflows/ci.yml)
 [![Go Reference](https://pkg.go.dev/badge/github.com/timzifer/fynefigure.svg)](https://pkg.go.dev/github.com/timzifer/fynefigure)
+[![Release](https://img.shields.io/github/v/release/timzifer/fynefigure?filter=v*)](https://github.com/timzifer/fynefigure/releases)
+[![Go version](https://img.shields.io/github/go-mod/go-version/timzifer/fynefigure)](go.mod)
 [![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 [figure](https://github.com/timzifer/figure) charts in a [Fyne](https://fyne.io) app.
